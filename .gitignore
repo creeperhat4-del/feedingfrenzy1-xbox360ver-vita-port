@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+*.vpk
+*.xex
+*.xpr
+*.pack
+!/port/vita/vita_shaders.pack
+*.gxp
+*.bin
+# build.sh: the work folders and the results (made from your copy of the game: never commit them)
+/work*/
+/release/

@@ -1,0 +1,4 @@
+apply_vita_arm32
+apply_functable_ptrsize
+apply_vita_cpu_lean
+apply_vita_window_fast
